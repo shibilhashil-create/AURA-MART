@@ -29,6 +29,14 @@ let STORE_SETTINGS = loadSettings();
 
 const HERO_SLIDES = [
   {
+    src: "assets/real/golden-crunch-poster.jpg",
+    alt: "Aura Mart Golden Crunch — Vacuum Dried Jackfruit Chips poster",
+    pos: "50% 50%",
+    fit: "contain",
+    bg: "linear-gradient(180deg, #7C2925 0%, #7C2925 63%, #E1D9CE 63%, #E1D9CE 100%)",
+    href: "#shop",
+  },
+  {
     src: "assets/real/jackfruit-black-waterfall.jpg",
     alt: "Black Aura Mart Vacuum Dried Jackfruit Chips pouch held over a sparkling Kerala waterfall stream",
     pos: "50% 58%",
@@ -311,11 +319,13 @@ function renderHero() {
   const dotsEl = document.getElementById("heroDots");
 
   slidesEl.innerHTML = HERO_SLIDES.map(
-    (s, i) => `
-      <div class="slide ${i === heroIdx ? "active" : ""}">
-        <img src="${s.src}" alt="${s.alt}" style="object-position:${s.pos || "50% 50%"}" />
-      </div>
-    `
+    (s, i) => {
+      const style = s.bg ? ` style="background:${s.bg}"` : "";
+      const imgStyle = `object-position:${s.pos || "50% 50%"};object-fit:${s.fit || "cover"}`;
+      const imgTag = `<img src="${s.src}" alt="${s.alt}" style="${imgStyle}" />`;
+      const inner = s.href ? `<a href="${s.href}" class="slide-link" aria-label="${s.alt}">${imgTag}</a>` : imgTag;
+      return `<div class="slide ${i === heroIdx ? "active" : ""}"${style}>${inner}</div>`;
+    }
   ).join("");
 
   dotsEl.innerHTML = HERO_SLIDES.map(

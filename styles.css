@@ -614,6 +614,13 @@ header.site nav a:active {
   object-fit: cover;
 }
 
+.slide-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
 .slide-arrow {
   position: absolute;
   top: 50%;
