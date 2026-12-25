@@ -102,7 +102,7 @@ const DEFAULT_PRODUCTS = [
     name: "Dry Vegetables Mix",
     category: "dry-mix",
     images: [
-      { src: "assets/dry-vegetables-mix.jpg?v=2", alt: "Bowl of crispy vacuum-dried vegetable chips", pos: "50% 50%" },
+      { src: "assets/dry-vegetables-mix.jpg", alt: "Bowl of crispy vacuum-dried vegetable chips", pos: "50% 50%" },
     ],
     sizes: [
       { label: "250g", price: 399 },
