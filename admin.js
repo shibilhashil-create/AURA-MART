@@ -70,6 +70,7 @@ const DEFAULT_PRODUCTS = [
       { src: "assets/real/sweet-potato-riverside.jpg", alt: "Aura Mart Sweet Potato Chips pouch held by a Kerala river", pos: "50% 62%" },
       { src: "assets/real/combo-jackfruit-sweet-potato.jpg", alt: "Sweet Potato Chips and Jackfruit Chips pouches on yellow flowers", pos: "50% 50%" },
       { src: "assets/real/combo-packs-flowers-1.jpg", alt: "White Sweet Potato and Jackfruit pouches surrounded by blossoms", pos: "50% 50%" },
+      { src: "assets/real/sweet-potato-chips-real-closeup.jpg", alt: "Close-up of actual crispy golden sweet potato chips", pos: "50% 50%" },
     ],
     sizes: [
       { label: "250g", price: 249 },
