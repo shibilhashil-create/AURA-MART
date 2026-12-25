@@ -1050,6 +1050,23 @@ header.site nav a:active {
   box-shadow: var(--shadow);
 }
 
+.insta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.btn-light-ghost {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.38);
+  color: #f3f9f4;
+}
+
+.btn-light-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+
 .insta-handle {
   font-family: var(--font-display);
   font-size: 1.25rem;
@@ -2119,6 +2136,11 @@ footer.site {
   .insta .btn {
     width: 100%;
     min-height: 46px;
+  }
+
+  .insta-actions {
+    width: 100%;
+    flex-direction: column;
   }
 
   .faq {

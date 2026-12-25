@@ -259,8 +259,10 @@ function buildOrderMessage() {
   const address = document.getElementById("custAddress").value.trim();
   const pin = document.getElementById("custPin").value.trim();
   const area = document.getElementById("custArea").value;
+  const orderType = document.getElementById("custOrderType")?.value || "Retail";
 
   const lines = ["*Aura Mart — New Order*", ""];
+  lines.push(`*Order type:* ${orderType}`);
   lines.push("*Items:*");
   items.forEach((item, i) => {
     lines.push(`${i + 1}. ${item.name} (${item.sizeLabel}) × ${item.qty} = ${formatPrice(item.lineTotal)}`);
@@ -671,7 +673,12 @@ function applySettingsToDOM() {
 
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => {
     if (a.id === "sendWhatsAppBtn") return;
-    a.href = waUrl;
+    if (a.href.includes("?text=")) {
+      const query = a.href.slice(a.href.indexOf("?"));
+      a.href = `${waUrl}${query}`;
+    } else {
+      a.href = waUrl;
+    }
     if (a.textContent.includes("85904") || /\d{5}\s?\d{5}/.test(a.textContent)) {
       a.textContent = a.textContent.replace(/\d{5}\s?\d{5}/, waDisp);
     }
@@ -816,7 +823,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeAllOverlays();
 });
 
-["custName", "custPhone", "custAddress", "custPin", "custArea"].forEach((id) => {
+["custName", "custPhone", "custAddress", "custPin", "custArea", "custOrderType"].forEach((id) => {
   const el = document.getElementById(id);
   el.addEventListener("input", () => {
     document.getElementById("formError").hidden = true;

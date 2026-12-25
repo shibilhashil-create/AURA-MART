@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <title>Aura Mart — Chips &amp; Dry Mixes</title>
-  <meta name="description" content="Fresh chips &amp; dry mixes delivered across Kerala in 3–4 days. Order on WhatsApp." />
+  <title>Aura Mart — Chips &amp; Dry Mixes | Retail &amp; Wholesale</title>
+  <meta name="description" content="Fresh chips &amp; dry mixes for retail and wholesale — delivered across Kerala and all India. Order on WhatsApp." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -46,9 +46,9 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1>Chips &amp; dry mixes, delivered <span class="hl">across Kerala.</span></h1>
+          <h1>Chips &amp; dry mixes, delivered <span class="hl">across India.</span></h1>
           <p class="lead">
-            Fresh evening snacks delivered to your door in 3–4 days.
+            Fresh retail &amp; wholesale snacks delivered across Kerala &amp; all India.
           </p>
           <div class="cta-row">
             <a class="btn btn-marigold" href="#shop">Shop now</a>
@@ -78,7 +78,7 @@
       <div class="wrap">
         <div class="catalogue-head">
           <h2>Shop</h2>
-          <p>Select pack size &amp; quantity, then send your order on WhatsApp.</p>
+          <p>Retail &amp; wholesale — select pack size &amp; quantity, then order on WhatsApp.</p>
         </div>
 
         <div class="toolbar">
@@ -115,7 +115,10 @@
             <div class="insta-handle">@_aura.mart</div>
             <h2>Follow us on Instagram</h2>
           </div>
-          <a class="btn btn-marigold" href="https://www.instagram.com/_aura.mart" target="_blank" rel="noopener noreferrer">Visit @_aura.mart</a>
+          <div class="insta-actions">
+            <a class="btn btn-marigold" href="https://www.instagram.com/_aura.mart" target="_blank" rel="noopener noreferrer">Visit @_aura.mart</a>
+            <a class="btn btn-light-ghost" href="https://wa.me/918590486268?text=Hi%20Aura%20Mart!%20I%27m%20interested%20in%20wholesale%20%2F%20bulk%20orders." target="_blank" rel="noopener noreferrer">Wholesale enquiries</a>
+          </div>
         </div>
       </div>
     </section>
@@ -128,7 +131,15 @@
           <details open>
             <summary>Delivery &amp; charges</summary>
             <div class="faq-body">
-              All Kerala delivery in 3–4 days. ₹70/kg within Kerala · ₹90/kg outside Kerala.
+              All India delivery (Kerala in 3–4 days). ₹70/kg within Kerala · ₹90/kg across India.
+            </div>
+          </details>
+          <details>
+            <summary>Wholesale &amp; bulk orders</summary>
+            <div class="faq-body">
+              We supply shops, supermarkets, and bulk events across India.
+              <a href="https://wa.me/918590486268?text=Hi%20Aura%20Mart!%20I%27m%20interested%20in%20wholesale%20%2F%20bulk%20orders." target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>
+              for wholesale rates.
             </div>
           </details>
           <details>
@@ -193,7 +204,7 @@
         <span>Total</span>
         <strong id="drawerSubtotal">₹0</strong>
       </div>
-      <p class="delivery-note">Delivery extra (₹70/kg Kerala · ₹90/kg outside).</p>
+      <p class="delivery-note">All India delivery (₹70/kg Kerala · ₹90/kg rest of India).</p>
       <button id="drawerPlaceOrder" class="btn btn-marigold btn-full" type="button">Place order →</button>
     </div>
   </aside>
@@ -251,10 +262,17 @@
               <span>Area</span>
               <select id="custArea" name="area">
                 <option value="Within Kerala · ₹70/kg">Kerala (₹70/kg)</option>
-                <option value="Outside Kerala · ₹90/kg">Outside (₹90/kg)</option>
+                <option value="All India (Outside Kerala) · ₹90/kg">All India (₹90/kg)</option>
               </select>
             </label>
           </div>
+          <label class="field">
+            <span>Order type</span>
+            <select id="custOrderType" name="orderType">
+              <option value="Retail">Retail</option>
+              <option value="Wholesale / Bulk">Wholesale / Bulk</option>
+            </select>
+          </label>
           <p id="formError" class="form-error" role="alert" hidden></p>
 
           <div class="checkout-actions">
